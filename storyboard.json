@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.1",
+  "title": "The Rock-Hewn Churches of Lalibela",
+  "slug": "lalibela_churches",
+  "project_status": "final",
+  "story_note": "Educational historical documentary on the 12th-century medieval Ethiopian marvel of King Lalibela carving 11 monolithic churches directly from living volcanic rock in the Lasta mountains.",
+  "source_note": "Historical records from the Gadla Lalibela (Life of Lalibela) and UNESCO World Heritage documentation.",
+  "audience": "Ethiopian families, students, educators, and global viewers interested in African architectural history and engineering.",
+  "intent": "Deliver an engaging and visually captivating educational history of how Ethiopia's medieval engineers and stone masons carved an entire sacred city from living rock without mortar.",
+  "narration_language": "am",
+  "subtitle_language": "en",
+  "narration_style": "Dramatic, commanding, educational Amharic historical storytelling with clear, expressive pacing.",
+  "narration_voice": {
+    "voice": "hasab:Yared",
+    "style_instruction": "commanding, educational, reverent Amharic historical narrative with clear diction and atmospheric weight",
+    "tempo": 1.0
+  },
+  "visual_style": "Cinematic historical documentary realism: medieval Ethiopia, Lasta highlands at golden hour, weathered red volcanic tuff, chisel marks, ancient basalt canyons, warm amber dust, 35mm film photography.",
+  "style_block": "Cinematic historical documentary, medieval Ethiopia 12th century, Roha Lasta mountains, chiselled red volcanic rock, warm amber sunlight and deep shadows, ultra-detailed architectural stonework, 35mm lens, atmospheric realism, no watermark, no text.",
+  "characters": [
+    {
+      "id": "lalibela",
+      "name": "King Lalibela",
+      "noun": "noble 12th-century Ethiopian monarch in royal robes",
+      "description": "Noble medieval Ethiopian king, dignified features, thoughtful dark eyes, trimmed black beard, wearing ceremonial royal white and gold embroidered vestments.",
+      "wardrobe": "Ceremonial hand-woven royal white robe with gold brocade trim and a silver pendant cross.",
+      "reference_asset": "outputs/references/lalibela_c1.jpg"
+    },
+    {
+      "id": "builder",
+      "name": "The Master Mason",
+      "noun": "seasoned medieval Ethiopian stone mason holding iron chisels",
+      "description": "Seasoned Ethiopian master mason, weathered hands coated in red stone dust, focused gaze, strong shoulders, wearing utilitarian earth-toned linen garments.",
+      "wardrobe": "Coarse woven earthen-red and ochre linen tunic tied with a leather tool belt holding iron chisels.",
+      "reference_asset": "outputs/references/builder_c1.jpg"
+    },
+    {
+      "id": "chronicler",
+      "name": "The Royal Chronicler",
+      "noun": "scholarly medieval scribe holding parchment manuscripts",
+      "description": "Scholarly Ethiopian monk and scribe, gentle expressive eyes, holding calfskin parchment manuscripts and a reed inkpen, draped in traditional monastic habit.",
+      "wardrobe": "Simple monastic white cotton shemma draped over dark robes, adorned with a wooden neck cross.",
+      "reference_asset": "outputs/references/chronicler_c1.jpg"
+    }
+  ],
+  "formats": [
+    {
+      "aspect_ratio": "9:16",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "aspect_ratio": "16:9",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "music": {
+    "status": "placeholder",
+    "caption": "Solemn atmospheric Ethiopian highland acoustic score with deep warm strings, subtle begena harp pulses and ceremonial krar undertones, dramatic and historically reverent, instrumental.",
+    "tempo_bpm": 72,
+    "key": "D minor",
+    "candidates": [],
+    "chosen": null,
+    "mix_direction": "Keep the score warm and subtle beneath the Amharic narration; allow ambient swells between architectural revelations.",
+    "cues": [
+      {
+        "at_shot": "shot_01",
+        "direction": "Low ambient strings enter as the mist rises over the Lasta mountains."
+      },
+      {
+        "at_shot": "shot_03",
+        "direction": "Deep rhythmic pulse begins as stone masons mark the monolithic rock face."
+      },
+      {
+        "at_shot": "shot_06",
+        "direction": "Awe-inspiring harmonic swell as Bete Giyorgis is revealed from above."
+      },
+      {
+        "at_shot": "shot_08",
+        "direction": "Triumphant, enduring orchestral cadence as the living heritage stands complete."
+      }
+    ]
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "duration_seconds": 8,
+      "characters": [
+        "chronicler"
+      ],
+      "reason": "Establish the medieval 12th-century mountain setting of Roha in the Lasta highlands.",
+      "narration": {
+        "text": "በዐሥራ ሁለተኛው መቶ ክፍለ ዘመን፣ በላስታ ተራሮች እምብርት ውስጥ፣ ታላቅ የታሪክ ምዕራፍ ተጀመረ።",
+        "source_en": "In the twelfth century, deep in the heart of the Lasta mountains, a monumental chapter of history began.",
+        "subtitle_en": "In the 12th century, in the heart of the Lasta mountains, a monumental chapter began.",
+        "lang": "am"
+      },
+      "keyframe_prompt": "Wide cinematic view of the rugged Ethiopian Lasta mountains at sunrise, golden morning mist drifting across ancient rocky plateaus, dramatic high-altitude savanna landscape.",
+      "motion_prompt": "Slow aerial push in toward the dramatic mountain crests as morning sunlight reveals the red stone cliffs.",
+      "camera_move": "push_in",
+      "seed": 4001,
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": []
+    },
+    {
+      "id": "shot_02",
+      "duration_seconds": 8,
+      "characters": [
+        "lalibela"
+      ],
+      "reason": "Introduce King Lalibela receiving the divine vision of carving a sacred sanctuary into living rock.",
+      "narration": {
+        "text": "ንጉሥ ላሊበላ ሕዝቡ በበረሃ ሳይንከራተት በእምነት የሚፀናበትን አዲስ ኢየሩሳሌም በዓለት ላይ ለመቅረጽ ራእይ አየ።",
+        "source_en": "King Lalibela envisioned a New Jerusalem carved into living stone, offering his people a sanctuary of enduring faith.",
+        "subtitle_en": "King Lalibela envisioned a New Jerusalem carved into stone, a sanctuary of enduring faith.",
+        "lang": "am"
+      },
+      "keyframe_prompt": "King Lalibela standing atop a red sandstone cliff overlooking the valley, royal embroidered vestments catching the wind, gazing reverently into the horizon.",
+      "motion_prompt": "Gentle slow pan right across King Lalibela as he surveys the stone landscape.",
+      "camera_move": "pan_right",
+      "seed": 4002,
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": []
+    },
+    {
+      "id": "shot_03",
+      "duration_seconds": 8,
+      "characters": [
+        "builder",
+        "lalibela"
+      ],
+      "reason": "Show the engineering planning: master masons surveying the monolithic volcanic bedrock.",
+      "narration": {
+        "text": "የተዋጣላቸው ግንበኞችና መሐንዲሶች የቀይ እሳተ ገሞራ ዓለቱን መርምረው ጥልቅ ቦዮችን ማውጣት ጀመሩ።",
+        "source_en": "Master masons and engineers inspected the monolithic volcanic rock, laying out deep trenches to isolate massive stone blocks.",
+        "subtitle_en": "Master masons inspected the volcanic rock, carving deep trenches to isolate massive blocks.",
+        "lang": "am"
+      },
+      "keyframe_prompt": "The master builder unrolling architectural sketches on calfskin parchment beside King Lalibela, examining the red basalt bedrock under warm morning light.",
+      "motion_prompt": "Slow camera push in toward the architect's parchment plans and the exposed bedrock.",
+      "camera_move": "push_in",
+      "seed": 4003,
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": []
+    },
+    {
+      "id": "shot_04",
+      "duration_seconds": 9,
+      "characters": [
+        "builder"
+      ],
+      "reason": "Highlight the unprecedented top-down excavation technique unique to Lalibela's architecture.",
+      "narration": {
+        "text": "ግንባታው የተለየ ነበር፤ ከሥር ወደ ላይ ሳይሆን፣ ከዓለቱ አናት ወደ ታች በመጥረብ ድንጋዩ ተፈለፈለ።",
+        "source_en": "The construction was unique: rather than building from the ground up, artisans carved downwards from the mountain's summit.",
+        "subtitle_en": "The technique was unique: instead of building upward, artisans carved downwards from the summit.",
+        "lang": "am"
+      },
+      "keyframe_prompt": "Artisans and stonecutters wielding bronze and iron chisels, chipping directly downward into the solid red mountain rock, stone dust catching the sunbeams.",
+      "motion_prompt": "Dramatic tilt down following the deep vertical chisel lines into the trench.",
+      "camera_move": "tilt_down",
+      "seed": 4004,
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": []
+    },
+    {
+      "id": "shot_05",
+      "duration_seconds": 8,
+      "characters": [
+        "builder"
+      ],
+      "reason": "Demonstrate the interior masonry: pillars, arches, and cross vaults carved without mortar.",
+      "narration": {
+        "text": "ያለ ምንም ጭቃና መያዣ፣ ዓለቱ ተቦርቡሮ ዓምዶች፣ መስኮቶችና ቅስቶች ከእራሱ ከድንጋዩ ተቀረጹ።",
+        "source_en": "Without mortar or external cement, the mountain was hollowed into pillars, grand archways, and sculpted windows.",
+        "subtitle_en": "Without mortar or cement, the mountain was hollowed into pillars, arches, and sculpted windows.",
+        "lang": "am"
+      },
+      "keyframe_prompt": "Interior of a rock-hewn monolithic church under construction, majestic sculpted pillars and cross vaults emerging directly from the solid living bedrock.",
+      "motion_prompt": "Slow camera pull out revealing the monumental interior carved out of single rock.",
+      "camera_move": "pull_out",
+      "seed": 4005,
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": []
+    },
+    {
+      "id": "shot_06",
+      "duration_seconds": 8,
+      "characters": [
+        "chronicler"
+      ],
+      "reason": "Reveal the architectural icon: Bete Giyorgis (Church of St. George) carved in the shape of a cross.",
+      "narration": {
+        "text": "በዓለም አድናቆትን ያተረፈው ባለ መስቀል ቅርጹ ቤተ ጊዮርጊስ፣ ከመሬት በታች በድንቅ ጥበብ ጎልቶ ታየ።",
+        "source_en": "The crowning masterpiece emerged: Bete Giyorgis, carved as an immaculate cross recessed into the deep subterranean rock.",
+        "subtitle_en": "The crowning marvel emerged: Bete Giyorgis, an immaculate cross carved into the earth.",
+        "lang": "am"
+      },
+      "keyframe_prompt": "High-angle dramatic perspective looking down at the cross-shaped roof of Bete Giyorgis, surrounded by deep sheer red trench walls, golden late afternoon light.",
+      "motion_prompt": "Smooth tilt up over the sunken cross-shaped church toward the surrounding mountains.",
+      "camera_move": "tilt_up",
+      "seed": 4006,
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": []
+    },
+    {
+      "id": "shot_07",
+      "duration_seconds": 9,
+      "characters": [
+        "chronicler",
+        "builder"
+      ],
+      "reason": "Illustrate the complex network of subterranean ceremonial tunnels connecting all eleven churches.",
+      "narration": {
+        "text": "አሥራ አንዱ አብያተ ክርስቲያናት በድብቅ የመሬት ውስጥ ዋሻዎችና መንገዶች እርስ በእርስ ተሳሰሩ።",
+        "source_en": "Eleven monolithic churches were woven together through intricate subterranean tunnels, trenches, and ceremonial passages.",
+        "subtitle_en": "Eleven churches were linked by intricate subterranean tunnels and ceremonial stone passages.",
+        "lang": "am"
+      },
+      "keyframe_prompt": "A shadowy hand-carved stone passageway connecting two rock churches, torchlight flickering on ancient chisel-marked rock walls.",
+      "motion_prompt": "Slow pan left following the subterranean trench path leading to a rock doorway.",
+      "camera_move": "pan_left",
+      "seed": 4007,
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": []
+    },
+    {
+      "id": "shot_08",
+      "duration_seconds": 8,
+      "characters": [
+        "lalibela"
+      ],
+      "reason": "Celebrate the completion and structural resilience of this medieval engineering feat.",
+      "narration": {
+        "text": "ዛሬም ድረስ እነዚህ ውቅር ሕንፃዎች የኢትዮጵያ ቀደምት የሥነ-ሕንፃና የኢንጂነሪንግ ጥበብ ምስክር ሆነው ጸንተው ይኖራሉ።",
+        "source_en": "Centuries later, these rock-hewn sanctuaries stand intact as a testament to early Ethiopian architecture and engineering genius.",
+        "subtitle_en": "Centuries later, these rock sanctuaries stand intact, a testament to Ethiopian engineering genius.",
+        "lang": "am"
+      },
+      "keyframe_prompt": "The panoramic view of the Lalibela complex at golden sunset, magnificent carved stone facades glowing with warm amber hues, standing proud against the sky.",
+      "motion_prompt": "Gentle push in toward the illuminated monolithic stone facade.",
+      "camera_move": "push_in",
+      "seed": 4008,
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": []
+    },
+    {
+      "id": "shot_09",
+      "duration_seconds": 7,
+      "characters": [
+        "chronicler"
+      ],
+      "reason": "Conclude with the living heritage and enduring spiritual and cultural pride of Lalibela.",
+      "narration": {
+        "text": "ላሊበላ ያለፈ ታሪክ ብቻ ሳይሆን፣ ሕያው ቅርስና የሰው ልጅ የማይበገር ጥበብ መገለጫ ነው።",
+        "source_en": "Lalibela is not merely ancient history, but a living testament to human endurance, faith, and timeless artistry.",
+        "subtitle_en": "Lalibela is not merely ancient history, but a living testament to human endurance and artistry.",
+        "lang": "am"
+      },
+      "keyframe_prompt": "A solitary Ethiopian elder monk in white vestments reading an illuminated Ge'ez manuscript in a stone courtyard of Lalibela, peaceful and timeless.",
+      "motion_prompt": "Slow gentle pull out as the dusk settles over the sacred rock sanctuary.",
+      "camera_move": "pull_out",
+      "seed": 4009,
+      "render": {
+        "9:16": "still",
+        "16:9": "still"
+      },
+      "reference_assets": []
+    }
+  ],
+  "end_card": {
+    "duration_seconds": 3,
+    "text": "Made with Go & AI"
+  },
+  "planned_duration_seconds": 76,
+  "production_notes": [
+    "Educational historical documentary on the 12th-century rock-hewn monolithic churches of Lalibela, Ethiopia.",
+    "All times are planned; actual timing is cut to the measured Amharic narration.",
+    "English subtitles and end card are burned into the video in the final edit.",
+    "Full-resolution vertical (9:16) and widescreen (16:9) masters are rendered."
+  ]
+}

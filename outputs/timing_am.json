@@ -1,0 +1,83 @@
+{
+  "fps": 24,
+  "tempo": 1,
+  "shots": [
+    {
+      "id": "shot_01",
+      "start": 0,
+      "duration": 6.625,
+      "narration_start": 0.35,
+      "narration_duration": 5.72,
+      "source_duration": 5.72
+    },
+    {
+      "id": "shot_02",
+      "start": 6.625,
+      "duration": 8.833333333333334,
+      "narration_start": 6.975,
+      "narration_duration": 7.9,
+      "source_duration": 7.9
+    },
+    {
+      "id": "shot_03",
+      "start": 15.458333333333334,
+      "duration": 7,
+      "narration_start": 15.808333333333334,
+      "narration_duration": 6.08,
+      "source_duration": 6.08
+    },
+    {
+      "id": "shot_04",
+      "start": 22.458333333333332,
+      "duration": 8,
+      "narration_start": 22.808333333333334,
+      "narration_duration": 7.06,
+      "source_duration": 7.06
+    },
+    {
+      "id": "shot_05",
+      "start": 30.458333333333332,
+      "duration": 8.208333333333334,
+      "narration_start": 30.808333333333334,
+      "narration_duration": 7.3,
+      "source_duration": 7.3
+    },
+    {
+      "id": "shot_06",
+      "start": 38.666666666666664,
+      "duration": 7.375,
+      "narration_start": 39.016666666666666,
+      "narration_duration": 6.46,
+      "source_duration": 6.46
+    },
+    {
+      "id": "shot_07",
+      "start": 46.041666666666664,
+      "duration": 6.875,
+      "narration_start": 46.391666666666666,
+      "narration_duration": 5.94,
+      "source_duration": 5.94
+    },
+    {
+      "id": "shot_08",
+      "start": 52.916666666666664,
+      "duration": 8.583333333333334,
+      "narration_start": 53.266666666666666,
+      "narration_duration": 7.68,
+      "source_duration": 7.68
+    },
+    {
+      "id": "shot_09",
+      "start": 61.5,
+      "duration": 6.833333333333333,
+      "narration_start": 61.85,
+      "narration_duration": 5.9,
+      "source_duration": 5.9
+    }
+  ],
+  "end_card": {
+    "start": 68.33333333333333,
+    "duration": 3
+  },
+  "total": 71.33333333333333
+}
