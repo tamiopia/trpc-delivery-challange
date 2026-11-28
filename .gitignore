@@ -1,0 +1,51 @@
+.env
+.env.*
+!.env.example
+kaggle.json
+outputs/tmp/
+outputs/smoke/
+outputs/clips/
+outputs/film/work/
+report/
+outputs/music/placeholder.wav
+
+# Private migration workspace and evidence
+.migration-private/
+migration-private/
+migration-evidence/
+reverse-engineering/
+migration-reports/
+docs/REVERSE_ENGINEERING.md
+docs/FEATURE_INVENTORY.md
+docs/GO_MIGRATION_PLAN.md
+docs/BEHAVIOR_CONTRACT.md
+docs/PARITY_REPORT.md
+AI_NOTES.md
+AGENT_NOTES.md
+MIGRATION_PLAN.md
+REVERSE_ENGINEERING.md
+FEATURE_INVENTORY.md
+BEHAVIOR_CONTRACT.md
+PARITY_REPORT.md
+PRIVATE_ARCHITECTURE.md
+
+# Build & test artifacts
+bin/
+dist/
+build/
+coverage/
+*.out
+*.exe
+
+# Temporary files
+scratch/
+*.tmp
+*.log
+*.bak
+*.orig
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
